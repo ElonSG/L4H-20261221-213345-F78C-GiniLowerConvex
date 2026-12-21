@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The values at the left and right endpoints are zero and one, respectively. Continuity handles the right endpoint where the usual derivative expression diverges.",
+      "clause": "giniLowerConvex",
+      "conclusion": "The target requires both monotonicity and convexity together on precisely the interval in the sentence after Equation 30.",
+      "definitions": "The real-valued function uses the positive dimension-minus-one denominator and the nonnegative square root of one minus the square of the normalized displacement.",
+      "dependencies": "One minus the square of the affine displacement is concave. Nondecreasing concave square root preserves concavity under composition, and subtraction from one reverses it to convexity.",
+      "hypotheses": "On the specified interval the normalized displacement runs from zero to one, so the radicand is nonnegative and decreases as the input increases.",
+      "nonvacuity": "The domain contains the endpoints and their midpoint even at the smallest admitted dimension, two.",
+      "quantifiers": "Every integer dimension at least two is covered, with both shape properties quantified on the entire closed interval from one to the dimension.",
+      "scope_and_credit": "Yang, Xu, Fei and Luo assert both properties after Equation 30 and use them in Equations 32 and 36. No derivation of those properties appears there.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f8a50cfe7c49e167d6d2a59b6652c830d279101a83af061c4d43033fd5716cc7",
+  "repository": "lean4human/L4H-20261221-213345-F78C-GiniLowerConvex",
+  "reviewer_operation": "site-review-8BLGAUI7ROesa9eW40A-T-gQs7xuHQ9Xw07ahlzc6jQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every integer dimension at least two is covered, with both shape properties quantified on the entire closed interval from one to the dimension. The real-valued function uses the positive dimension-minus-one denominator and the nonnegative square root of one minus the square of the normalized displacement. On the specified interval the normalized displacement runs from zero to one, so the radicand is nonnegative and decreases as the input increases. The target requires both monotonicity and convexity together on precisely the interval in the sentence after Equation 30. The values at the left and right endpoints are zero and one, respectively. Continuity handles the right endpoint where the usual derivative expression diverges.",
+  "source_digest": "25220207106e7231c0d9bbb79e1f7f8a0e8df46b682b82126b3d0285b544b62e",
+  "target_id": "proposition"
+}
