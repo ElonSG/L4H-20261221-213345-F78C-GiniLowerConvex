@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "d9c4c7a7e939bec3bde4e79fc12a4047c83c6612ba900e3c2023ae6bf93ed9aa",
-      "source": {
-        "revision": "ae087943fd0f639caf99bce4447f8ea27ee9e559",
-        "path": "README.md",
-        "sha256": "25220207106e7231c0d9bbb79e1f7f8a0e8df46b682b82126b3d0285b544b62e",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 6, Section III, Equation 30 and following sentence",
-        "prior_credit": "Yang, Xu, Fei and Luo state convexity and monotonicity after Equation 30 without proving them there. Codex (GPT-6), independent formalizer, proves both on the closed interval in LowerFunctionSolution.lean (SHA-256 e8b28fa45f336131f7d7f8ef3b1a5cd9240bf8f4fdc7eab94ab43f70b9eff058)."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $d\\ge2$, the function $f_d(x)=1-\\sqrt{1-((x-1)/(d-1))^2}$ is nondecreasing and convex on the closed interval $[1,d]$.",
@@ -38,7 +23,46 @@
           "title": "Gini 迹范数下界函数的凸性与单调性",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The values at the two endpoints are zero and one. The square root at the upper endpoint is zero, included in the target.",
+        "correspondence": {
+          "conclusion": "For each integer $d\\ge2$, the function $f_d(x)=1-\\sqrt{1-((x-1)/(d-1))^2}$ is nondecreasing and convex on the closed interval $[1,d]$.",
+          "correspondence": "The property needed for the Jensen argument is encoded directly by MonotoneOn and ConvexOn on the exact interval. The local full proof passed Lean.",
+          "definitions": "The argument is real, the dimension is at least two, and the interval is closed.",
+          "hypotheses": "The argument is real, the dimension is at least two, and the interval is closed.",
+          "reviewer": "site-review-8BLGAUI7ROesa9eW40A-T-gQs7xuHQ9Xw07ahlzc6jQ",
+          "scope": "Page 6, Section III, Equation 30 and following sentence",
+          "source_statement": "For each integer $d\\ge2$, the function $f_d(x)=1-\\sqrt{1-((x-1)/(d-1))^2}$ is nondecreasing and convex on the closed interval $[1,d]$."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "The argument is real, the dimension is at least two, and the interval is closed.",
+        "evidence": {
+          "audit_sha256": "b319cd6ae9b7c3287bd6388a31ec6092d3ea7f01691ac5beeac2329013b21b19",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f8a50cfe7c49e167d6d2a59b6652c830d279101a83af061c4d43033fd5716cc7"
+        },
+        "nonvacuity": "The interval contains both endpoints one and d, which are distinct because the dimension is at least two.",
+        "preparer": "site-publication-ae087943fd0f639caf99bce4447f8ea27ee9e559",
+        "reviewer": "site-review-8BLGAUI7ROesa9eW40A-T-gQs7xuHQ9Xw07ahlzc6jQ",
+        "source_sha256": "25220207106e7231c0d9bbb79e1f7f8a0e8df46b682b82126b3d0285b544b62e",
+        "target_digest": "d9c4c7a7e939bec3bde4e79fc12a4047c83c6612ba900e3c2023ae6bf93ed9aa"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 6, Section III, Equation 30 and following sentence",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state convexity and monotonicity after Equation 30 without proving them there. Codex (GPT-6), independent formalizer, proves both on the closed interval in LowerFunctionSolution.lean (SHA-256 e8b28fa45f336131f7d7f8ef3b1a5cd9240bf8f4fdc7eab94ab43f70b9eff058).",
+        "revision": "ae087943fd0f639caf99bce4447f8ea27ee9e559",
+        "sha256": "25220207106e7231c0d9bbb79e1f7f8a0e8df46b682b82126b3d0285b544b62e"
+      },
+      "state": "ready",
+      "target_digest": "d9c4c7a7e939bec3bde4e79fc12a4047c83c6612ba900e3c2023ae6bf93ed9aa"
     }
   }
 }
