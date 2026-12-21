@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-213345-F78C-GiniLowerConvex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d9c4c7a7e939bec3bde4e79fc12a4047c83c6612ba900e3c2023ae6bf93ed9aa",
+      "source": {
+        "revision": "ae087943fd0f639caf99bce4447f8ea27ee9e559",
+        "path": "README.md",
+        "sha256": "25220207106e7231c0d9bbb79e1f7f8a0e8df46b682b82126b3d0285b544b62e",
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 6, Section III, Equation 30 and following sentence",
+        "prior_credit": "Yang, Xu, Fei and Luo state convexity and monotonicity after Equation 30 without proving them there. Codex (GPT-6), independent formalizer, proves both on the closed interval in LowerFunctionSolution.lean (SHA-256 e8b28fa45f336131f7d7f8ef3b1a5cd9240bf8f4fdc7eab94ab43f70b9eff058)."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $d\\ge2$, the function $f_d(x)=1-\\sqrt{1-((x-1)/(d-1))^2}$ is nondecreasing and convex on the closed interval $[1,d]$.",
+          "title": "Convexity and monotonicity of the Gini trace-norm bound",
+          "value": "The scalar properties stated in the paper support its Jensen argument. The independent Lean proof verifies both properties for the whole interval, including the right endpoint."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge2$，函数 $f_d(x)=1-\\sqrt{1-((x-1)/(d-1))^2}$ 在闭区间 $[1,d]$ 上单调不减且为凸函数。",
+          "title": "Gini 迹范数下界函数的凸性与单调性",
+          "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
+        }
+      }
+    }
+  }
 }
